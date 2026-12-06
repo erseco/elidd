@@ -285,7 +285,7 @@ function loadData(url, callback) {
 }
 
 // Cargando datos del yml:
-loadData('mrcdd.yml?v=1792598291', loaded => {
+loadData('mrcdd.yml?v=1796595165', loaded => {
   entries = indexEntries(loaded);
   readSelection();
   fillTable(loaded);
